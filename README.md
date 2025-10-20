@@ -1,5 +1,8 @@
 # Predicting_Breast_Cancer_Using_Machine_Learning
 
+[Kaggle Notebook](https://www.kaggle.com/code/carolinariddick/predicting-breast-cancer-using-machine-learning/edit/run/269522164)
+
+
 ### Notebook: Breast Cancer Classification with Logistic Regression
 This notebook implements a classification model using Logistic Regression to predict whether a tumor is malignant or benign using the scikit-learn Breast Cancer dataset. It also evaluates the model and visualizes important results.
 
